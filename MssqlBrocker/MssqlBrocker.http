@@ -1,0 +1,6 @@
+@MssqlBrocker_HostAddress = http://localhost:5216
+
+GET {{MssqlBrocker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
